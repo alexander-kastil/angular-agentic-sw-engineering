@@ -1,0 +1,866 @@
+{
+  "schema": "class-builder-mapping/1",
+  "type": "it-training",
+  "slug": "angular-agentic-sw-engineering",
+  "course": {
+    "title": "Angular Agentic Software Engineering with Claude Code & GitHub Copilot",
+    "description": "Companion Material for Class Delivery by [Alexander Kastil](https://www.integrations.at/kontakt-impressum.aspx)\n\nThis workshop is for experienced Angular developers who want to master modern Angular development and learn to work with AI agents as a natural part of their daily workflow. Over twelve modules you will build real Angular v22 applications using standalone components, signal-based state, signal queries, and inject-based dependency injection throughout. Every concept is introduced through working demos that you can run, extend, and experiment with.\n\nYou start by setting up Claude Code and GitHub Copilot as your development partners, learning to write harness files, skills, subagents, and hooks that shape how these agents assist you across every module that follows. The tools and habits you establish here stay with you for the rest of the course, so agentic development is not a standalone topic but a way of working you bring to every subsequent module.\n\nWith your tooling in place, you move into Angular's reactive core. Signals are the primary state primitive in modern Angular, and you cover the complete API including `signal()`, `computed()`, `effect()`, `linkedSignal()`, and `model()`, together with `httpResource()`, resource `chain()`, streaming resources, and `debounced()` for declarative data loading. The component module then builds on that foundation with signal queries, modern control flow, content projection, directive composition, programmatic components, `@angular/aria`, and `@defer`.\n\nSignal Forms introduce a schema-driven approach to form construction where field state is exposed as signals that wire directly into your templates, including `validateHttp`, `FormValueControl`, JSON-driven dynamic forms, and date validators. You then step into reactive programming with RxJS, covering flattening and combining strategies, error handling, custom operators, and the interop patterns that connect observables and signals in both directions.\n\nApplication-level state comes next with NgRx SignalStore. You build stores using `withState()`, `withComputed()`, `withMethods()`, and `withEntities()`, compose them with `withFeature` and `withProps`, extend resources, and use the events plugin. Advanced routing follows, covering functional guards, HTTP interceptors, signal-based resolvers, route inputs, `provideAppInitializer` with `injectAsync`, `animate.enter`/`animate.leave`, and view transitions.\n\nThe last modules focus on production quality. Testing with Vitest covers signal input tests, service tests, SignalStore tests, zoneless async testing, and Playwright, built around a demo where the agent writes the spec and a mutation round proves it. WebMCP then turns the application itself into something an agent can drive: seven demos expose a plain page, a signal, a component, a signal form, a SignalStore and the router as agent tools, and a suite that calls those tools the way an agent would. Optimization and compliance covers Lighthouse, Rolldown bundle optimization, `@defer` triggers, virtual scrolling, image optimization, WCAG 2.2 AA with `@angular/aria`, and a gate on the pull request. Hybrid rendering closes the Angular topics with server routes, `AngularNodeAppEngine`, incremental hydration, and the transfer cache. The course ends with an agentic DevOps track that deploys and verifies a real site.\n\nBy the end of the workshop you will have a thorough understanding of how modern Angular applications are structured and a set of agentic workflows that make you faster at building and maintaining them. The combination of deep Angular knowledge and effective AI collaboration is what this course is designed to give you.",
+    "language": "en",
+    "audience": [
+      "Experienced Angular developers adopting modern Angular v22 patterns",
+      "Teams migrating from legacy patterns to signals, Signal Forms, and NgRx SignalStore",
+      "Developers seeking structured coverage of advanced routing, testing, performance, compliance, and SSR"
+    ],
+    "prerequisites": [
+      "Solid experience with Angular (components, services, routing, forms)",
+      "Familiarity with TypeScript and RxJS basics"
+    ],
+    "lastUpdated": "2026-12-06",
+    "setupRequirements": [
+      {
+        "title": "Class Environment Setup",
+        "guide": "setup/readme.md"
+      }
+    ],
+    "durationDays": 5,
+    "image": "https://integrations.at/images/class-pictures/angular-agentic-swe.webp"
+  },
+  "deployment": {
+    "title": "General deployment",
+    "guide": "setup/readme.md"
+  },
+  "modules": [
+    {
+      "number": 1,
+      "id": "01-agentic-dev",
+      "title": "Agentic Angular Software Engineering",
+      "knowledge": "demos/01-agentic-dev/readme.md",
+      "slides": [],
+      "topics": [],
+      "demos": [
+        {
+          "title": "Angular CLI MCP Server",
+          "guide": "demos/01-agentic-dev/ng-agentic/public/markdown/angular-mcp-server.md"
+        },
+        {
+          "title": "Harness Files",
+          "guide": "demos/01-agentic-dev/ng-agentic/public/markdown/harness-files.md"
+        },
+        {
+          "title": "Agent Skills",
+          "guide": "demos/01-agentic-dev/ng-agentic/public/markdown/agent-skills.md"
+        },
+        {
+          "title": "Angular Expert Agent",
+          "guide": "demos/01-agentic-dev/ng-agentic/public/markdown/angular-expert-agent.md"
+        },
+        {
+          "title": "Hooks and Quality Gates",
+          "guide": "demos/01-agentic-dev/ng-agentic/public/markdown/hooks-and-gates.md"
+        },
+        {
+          "title": "WebMCP Counterpart",
+          "guide": "demos/01-agentic-dev/ng-agentic/public/markdown/webmcp-counterpart.md"
+        }
+      ],
+      "labs": [
+        {
+          "title": "Build the Secrets and Document Vault Workbench",
+          "guide": "labs/lab-01/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "id": "02-signals",
+      "title": "Mastering Signals",
+      "knowledge": "demos/02-signals/readme.md",
+      "slides": [],
+      "topics": [],
+      "demos": [
+        {
+          "title": "Signals Basics",
+          "guide": "demos/02-signals/ng-signals/public/markdown/signals-basics.md"
+        },
+        {
+          "title": "HTTP Resource API",
+          "guide": "demos/02-signals/ng-signals/public/markdown/http-resource.md"
+        },
+        {
+          "title": "Signal Effects & Filtering",
+          "guide": "demos/02-signals/ng-signals/public/markdown/signal-effects.md"
+        },
+        {
+          "title": "Input Signals",
+          "guide": "demos/02-signals/ng-signals/public/markdown/signal-inputs.md"
+        },
+        {
+          "title": "Signal Equality",
+          "guide": "demos/02-signals/ng-signals/public/markdown/signal-equality.md"
+        },
+        {
+          "title": "LinkedSignal & Reset",
+          "guide": "demos/02-signals/ng-signals/public/markdown/linked-signal-reset.md"
+        },
+        {
+          "title": "LinkedSignal with a Custom Set",
+          "guide": "demos/02-signals/ng-signals/public/markdown/linked-signal-set.md"
+        },
+        {
+          "title": "Effect Cleanup & One-Shot Effects",
+          "guide": "demos/02-signals/ng-signals/public/markdown/effect-cleanup.md"
+        },
+        {
+          "title": "Model Two-Way Binding",
+          "guide": "demos/02-signals/ng-signals/public/markdown/model-inputs.md"
+        },
+        {
+          "title": "Signals Container-Presenter",
+          "guide": "demos/02-signals/ng-signals/public/markdown/container-presenter.md"
+        },
+        {
+          "title": "RxJS Interop",
+          "guide": "demos/02-signals/ng-signals/public/markdown/rxjs-interop.md"
+        },
+        {
+          "title": "Chained Resources",
+          "guide": "demos/02-signals/ng-signals/public/markdown/resource-chain.md"
+        },
+        {
+          "title": "Debounced Search",
+          "guide": "demos/02-signals/ng-signals/public/markdown/debounced-search.md"
+        },
+        {
+          "title": "Service Decorator & injectAsync",
+          "guide": "demos/02-signals/ng-signals/public/markdown/service-injectasync.md"
+        },
+        {
+          "title": "Reading the Signal Graph",
+          "guide": "demos/02-signals/ng-signals/public/markdown/devtools-signal-graph.md"
+        }
+      ],
+      "labs": [
+        {
+          "title": "Load the Secrets of a List with Signals",
+          "guide": "labs/lab-02/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "id": "03-components",
+      "title": "Component Composition and Signal Queries",
+      "knowledge": "demos/03-components/readme.md",
+      "slides": [],
+      "topics": [],
+      "demos": [
+        {
+          "title": "Control Flow and Template Syntax",
+          "guide": "demos/03-components/ng-components/public/markdown/control-flow.md"
+        },
+        {
+          "title": "Defer Triggers, Placeholder, Loading and Error",
+          "guide": "demos/03-components/ng-components/public/markdown/defer-idle-timeout.md"
+        },
+        {
+          "title": "Content Projection",
+          "guide": "demos/03-components/ng-components/public/markdown/content-projection.md"
+        },
+        {
+          "title": "Directive Composition",
+          "guide": "demos/03-components/ng-components/public/markdown/directive-composition.md"
+        },
+        {
+          "title": "Signal Queries",
+          "guide": "demos/03-components/ng-components/public/markdown/signal-queries.md"
+        },
+        {
+          "title": "Accessible Composition with @angular/aria",
+          "guide": "demos/03-components/ng-components/public/markdown/aria-composition.md"
+        },
+        {
+          "title": "Template vs Container",
+          "guide": "demos/03-components/ng-components/public/markdown/template-vs-container.md"
+        },
+        {
+          "title": "Host Bindings and Listeners",
+          "guide": "demos/03-components/ng-components/public/markdown/host-binding-listener.md"
+        },
+        {
+          "title": "Dynamic Components and Creation-Time Bindings",
+          "guide": "demos/03-components/ng-components/public/markdown/dynamic-components.md"
+        },
+        {
+          "title": "Resource API",
+          "guide": "demos/03-components/ng-components/public/markdown/resource-api.md"
+        },
+        {
+          "title": "Resources with Parameters",
+          "guide": "demos/03-components/ng-components/public/markdown/resource-with-params.md"
+        },
+        {
+          "title": "Driving a Component Refactor with an Agent",
+          "guide": "demos/03-components/ng-components/public/markdown/agentic-refactor.md"
+        },
+        {
+          "title": "Angular 22 Anti-Patterns",
+          "guide": "demos/03-components/ng-components/public/markdown/antipatterns.md"
+        }
+      ],
+      "labs": [
+        {
+          "title": "Compose the Workbench from Accessible Components",
+          "guide": "labs/lab-03/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "id": "04-signal-forms",
+      "title": "Signal Forms",
+      "knowledge": "demos/04-signal-forms/readme.md",
+      "slides": [],
+      "topics": [],
+      "demos": [
+        {
+          "title": "Fields, Values & State",
+          "guide": "demos/04-signal-forms/ng-signal-forms/public/markdown/form-control.md"
+        },
+        {
+          "title": "Form Submission",
+          "guide": "demos/04-signal-forms/ng-signal-forms/public/markdown/signal-forms-submit.md"
+        },
+        {
+          "title": "Nested Objects",
+          "guide": "demos/04-signal-forms/ng-signal-forms/public/markdown/nested-objects.md"
+        },
+        {
+          "title": "Form Arrays",
+          "guide": "demos/04-signal-forms/ng-signal-forms/public/markdown/form-array.md"
+        },
+        {
+          "title": "Validation & Cross-Field Rules",
+          "guide": "demos/04-signal-forms/ng-signal-forms/public/markdown/validation-intro.md"
+        },
+        {
+          "title": "Arrays with Schema",
+          "guide": "demos/04-signal-forms/ng-signal-forms/public/markdown/sf-arrays-objects.md"
+        },
+        {
+          "title": "Nullable & Optional Fields",
+          "guide": "demos/04-signal-forms/ng-signal-forms/public/markdown/sf-null-values.md"
+        },
+        {
+          "title": "Async Validation",
+          "guide": "demos/04-signal-forms/ng-signal-forms/public/markdown/validators.md"
+        },
+        {
+          "title": "Conditional Validators",
+          "guide": "demos/04-signal-forms/ng-signal-forms/public/markdown/sf-when.md"
+        },
+        {
+          "title": "Date Validators",
+          "guide": "demos/04-signal-forms/ng-signal-forms/public/markdown/date-validators.md"
+        },
+        {
+          "title": "Error Display",
+          "guide": "demos/04-signal-forms/ng-signal-forms/public/markdown/form-errors.md"
+        },
+        {
+          "title": "ErrorStateMatcher",
+          "guide": "demos/04-signal-forms/ng-signal-forms/public/markdown/err-state-matcher.md"
+        },
+        {
+          "title": "Conditional Fields",
+          "guide": "demos/04-signal-forms/ng-signal-forms/public/markdown/signal-forms-conditional.md"
+        },
+        {
+          "title": "Cascading Dropdowns",
+          "guide": "demos/04-signal-forms/ng-signal-forms/public/markdown/cascade.md"
+        },
+        {
+          "title": "Pets CRUD",
+          "guide": "demos/04-signal-forms/ng-signal-forms/public/markdown/signal-forms-pets.md"
+        },
+        {
+          "title": "Container Presenter + Signal Store",
+          "guide": "demos/04-signal-forms/ng-signal-forms/public/markdown/container-presenter.md"
+        },
+        {
+          "title": "Custom Controls",
+          "guide": "demos/04-signal-forms/ng-signal-forms/public/markdown/form-value-control.md"
+        },
+        {
+          "title": "Dynamic Forms from JSON",
+          "guide": "demos/04-signal-forms/ng-signal-forms/public/markdown/json-dynamic-form.md"
+        },
+        {
+          "title": "Accessible Autocomplete",
+          "guide": "demos/04-signal-forms/ng-signal-forms/public/markdown/aria-autocomplete.md"
+        },
+        {
+          "title": "Reactive Forms Migration",
+          "guide": "demos/04-signal-forms/ng-signal-forms/public/markdown/reactive-forms-migration.md"
+        },
+        {
+          "title": "Reviewing AI-Written Form Tests",
+          "guide": "demos/04-signal-forms/ng-signal-forms/public/markdown/ai-written-form-tests.md"
+        }
+      ],
+      "labs": [
+        {
+          "title": "Edit a Secret with a Signal Form",
+          "guide": "labs/lab-04/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "id": "05-reactive",
+      "title": "RxJS Where It Still Matters",
+      "knowledge": "demos/05-reactive/readme.md",
+      "slides": [],
+      "topics": [],
+      "demos": [
+        {
+          "title": "Subscribe vs Stream vs Signal",
+          "guide": "demos/05-reactive/ng-reactive/public/markdown/subscribe-vs-stream-vs-signal.md"
+        },
+        {
+          "title": "Flattening Strategies",
+          "guide": "demos/05-reactive/ng-reactive/public/markdown/flattening-strategies.md"
+        },
+        {
+          "title": "Combining Streams",
+          "guide": "demos/05-reactive/ng-reactive/public/markdown/combining.md"
+        },
+        {
+          "title": "Error Handling",
+          "guide": "demos/05-reactive/ng-reactive/public/markdown/error-handling.md"
+        },
+        {
+          "title": "Signal Interop, Both Ways",
+          "guide": "demos/05-reactive/ng-reactive/public/markdown/interop.md"
+        },
+        {
+          "title": "Debounce Three Ways",
+          "guide": "demos/05-reactive/ng-reactive/public/markdown/debounce-three-ways.md"
+        },
+        {
+          "title": "rxResource vs switchMap",
+          "guide": "demos/05-reactive/ng-reactive/public/markdown/rxresource-vs-switchmap.md"
+        },
+        {
+          "title": "RxJS to Signals Migration",
+          "guide": "demos/05-reactive/ng-reactive/public/markdown/rxjs-to-signals-migration.md"
+        }
+      ],
+      "labs": [
+        {
+          "title": "Upload, Export and Retry with RxJS",
+          "guide": "labs/lab-05/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "id": "06-ngrx-signals",
+      "title": "State Management with NgRx SignalStore",
+      "knowledge": "demos/06-ngrx-signals/readme.md",
+      "slides": [],
+      "topics": [],
+      "demos": [
+        {
+          "title": "SignalStore App State",
+          "guide": "demos/06-ngrx-signals/ngrx-signal-store/public/markdown/app-state.md"
+        },
+        {
+          "title": "SignalStore CRUD",
+          "guide": "demos/06-ngrx-signals/ngrx-signal-store/public/markdown/store-crud.md"
+        },
+        {
+          "title": "Deep Signals",
+          "guide": "demos/06-ngrx-signals/ngrx-signal-store/public/markdown/deep-signals.md"
+        },
+        {
+          "title": "Linked State",
+          "guide": "demos/06-ngrx-signals/ngrx-signal-store/public/markdown/linked-state.md"
+        },
+        {
+          "title": "SignalStore Entities",
+          "guide": "demos/06-ngrx-signals/ngrx-signal-store/public/markdown/store-entities.md"
+        },
+        {
+          "title": "Skills with withEntities",
+          "guide": "demos/06-ngrx-signals/ngrx-signal-store/public/markdown/skills-entities.md"
+        },
+        {
+          "title": "Resource Extensions",
+          "guide": "demos/06-ngrx-signals/ngrx-signal-store/public/markdown/store-resource.md"
+        },
+        {
+          "title": "Request Status Feature",
+          "guide": "demos/06-ngrx-signals/ngrx-signal-store/public/markdown/custom-store-features.md"
+        },
+        {
+          "title": "Event-Based Store",
+          "guide": "demos/06-ngrx-signals/ngrx-signal-store/public/markdown/store-events.md"
+        },
+        {
+          "title": "Markdown Editor",
+          "guide": "demos/06-ngrx-signals/ngrx-signal-store/public/markdown/markdown-editor.md"
+        },
+        {
+          "title": "Store Composition",
+          "guide": "demos/06-ngrx-signals/ngrx-signal-store/public/markdown/store-composition.md"
+        },
+        {
+          "title": "Classic NgRx to SignalStore",
+          "guide": "demos/06-ngrx-signals/ngrx-signal-store/public/markdown/classic-to-signalstore.md"
+        }
+      ],
+      "labs": [
+        {
+          "title": "Replace the Scattered Signals with a SignalStore",
+          "guide": "labs/lab-06/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "id": "07-routing-app-init",
+      "title": "Advanced Routing and App Initialization",
+      "knowledge": "demos/07-routing-app-init/readme.md",
+      "slides": [],
+      "topics": [],
+      "demos": [
+        {
+          "title": "App Initialization and inject()",
+          "guide": "demos/07-routing-app-init/routing-app-init/public/markdown/app-init.md"
+        },
+        {
+          "title": "Async App Initialization with injectAsync",
+          "guide": "demos/07-routing-app-init/routing-app-init/public/markdown/app-initializer-async.md"
+        },
+        {
+          "title": "The @Service Decorator and the Service Migration",
+          "guide": "demos/07-routing-app-init/routing-app-init/public/markdown/service-migration.md"
+        },
+        {
+          "title": "Error Handling",
+          "guide": "demos/07-routing-app-init/routing-app-init/public/markdown/http-errors.md"
+        },
+        {
+          "title": "HTTP Interceptors",
+          "guide": "demos/07-routing-app-init/routing-app-init/public/markdown/interceptor.md"
+        },
+        {
+          "title": "Navigation Errors and the Global ErrorHandler",
+          "guide": "demos/07-routing-app-init/routing-app-init/public/markdown/navigation-errors.md"
+        },
+        {
+          "title": "Component Input Bindings and Query Parameters",
+          "guide": "demos/07-routing-app-init/routing-app-init/public/markdown/router-bindings.md"
+        },
+        {
+          "title": "Route Input Bindings and Parameter Inheritance",
+          "guide": "demos/07-routing-app-init/routing-app-init/public/markdown/route-inputs.md"
+        },
+        {
+          "title": "Route Titles",
+          "guide": "demos/07-routing-app-init/routing-app-init/public/markdown/route-titles.md"
+        },
+        {
+          "title": "Route Resolvers with Signals",
+          "guide": "demos/07-routing-app-init/routing-app-init/public/markdown/route-resolvers-signals.md"
+        },
+        {
+          "title": "CanMatch Guard",
+          "guide": "demos/07-routing-app-init/routing-app-init/public/markdown/can-match-guard.md"
+        },
+        {
+          "title": "Route Guards",
+          "guide": "demos/07-routing-app-init/routing-app-init/public/markdown/multi-guard.md"
+        },
+        {
+          "title": "Preloading Strategy",
+          "guide": "demos/07-routing-app-init/routing-app-init/public/markdown/preloading-strategy.md"
+        },
+        {
+          "title": "A SignalStore Driven by Route Parameters",
+          "guide": "demos/07-routing-app-init/routing-app-init/public/markdown/route-driven-store.md"
+        },
+        {
+          "title": "Router Animations",
+          "guide": "demos/07-routing-app-init/routing-app-init/public/markdown/router-animations.md"
+        },
+        {
+          "title": "animate.enter and animate.leave on Route Transitions",
+          "guide": "demos/07-routing-app-init/routing-app-init/public/markdown/animate-enter-leave.md"
+        },
+        {
+          "title": "View Transitions on Navigation",
+          "guide": "demos/07-routing-app-init/routing-app-init/public/markdown/view-transitions.md"
+        }
+      ],
+      "labs": [
+        {
+          "title": "Put the Workbench State in the URL",
+          "guide": "labs/lab-07/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "id": "08-testing",
+      "title": "Advanced Testing with Vitest and Playwright",
+      "knowledge": "demos/08-testing/readme.md",
+      "slides": [],
+      "topics": [],
+      "demos": [
+        {
+          "title": "Karma to Vitest Migration",
+          "guide": "demos/08-testing/vitetest-testing/public/markdown/karma-to-vitest.md"
+        },
+        {
+          "title": "Testing Foundations",
+          "guide": "demos/08-testing/vitetest-testing/public/markdown/testing-foundations.md"
+        },
+        {
+          "title": "Test Directive — CapitalizeDirective",
+          "guide": "demos/08-testing/vitetest-testing/public/markdown/directive.md"
+        },
+        {
+          "title": "Service HTTP Test — CustomersService",
+          "guide": "demos/08-testing/vitetest-testing/public/markdown/httptest.md"
+        },
+        {
+          "title": "Test httpResource — SkillsResourceComponent",
+          "guide": "demos/08-testing/vitetest-testing/public/markdown/httptest-signal.md"
+        },
+        {
+          "title": "HTTP Error Tests",
+          "guide": "demos/08-testing/vitetest-testing/public/markdown/http-error-tests.md"
+        },
+        {
+          "title": "Comp DOM Test — CustomersTableComponent",
+          "guide": "demos/08-testing/vitetest-testing/public/markdown/component-write.md"
+        },
+        {
+          "title": "Input Signals & Outputs — CustomerEditComponent",
+          "guide": "demos/08-testing/vitetest-testing/public/markdown/component-input-signals.md"
+        },
+        {
+          "title": "CRUD Customers — SimpleCustomersComponent",
+          "guide": "demos/08-testing/vitetest-testing/public/markdown/component-test.md"
+        },
+        {
+          "title": "Comp Spy — CustomersComponent",
+          "guide": "demos/08-testing/vitetest-testing/public/markdown/component-spy.md"
+        },
+        {
+          "title": "Test a Signal Form",
+          "guide": "demos/08-testing/vitetest-testing/public/markdown/signal-forms-testing.md"
+        },
+        {
+          "title": "Zoneless Async",
+          "guide": "demos/08-testing/vitetest-testing/public/markdown/zoneless-async.md"
+        },
+        {
+          "title": "Container / Presenter — Customers",
+          "guide": "demos/08-testing/vitetest-testing/public/markdown/component-integration.md"
+        },
+        {
+          "title": "Test Signal Store — markdownEditorStore",
+          "guide": "demos/08-testing/vitetest-testing/public/markdown/test-signals-store.md"
+        },
+        {
+          "title": "Playwright E2E Testing",
+          "guide": "demos/08-testing/vitetest-testing/public/markdown/playwright.md"
+        },
+        {
+          "title": "AI Writes the Test",
+          "guide": "demos/08-testing/vitetest-testing/public/markdown/ai-generated-test.md"
+        },
+        {
+          "title": "AI Writes the Test",
+          "guide": "demos/08-testing/vitetest-testing/public/markdown/ai-writes-the-test.md"
+        }
+      ],
+      "labs": [
+        {
+          "title": "Let the Agent Write the Specs and Prove Them by Mutation",
+          "guide": "labs/lab-08/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "id": "09-webmcp",
+      "title": "WebMCP: The Agentic Web",
+      "knowledge": "demos/09-webmcp/readme.md",
+      "slides": [],
+      "topics": [],
+      "demos": [
+        {
+          "title": "WebMCP Counterpart",
+          "guide": "demos/09-webmcp/ng-webmcp/public/markdown/webmcp-counterpart.md"
+        },
+        {
+          "title": "Signals as WebMCP Tools",
+          "guide": "demos/09-webmcp/ng-webmcp/public/markdown/webmcp-signal.md"
+        },
+        {
+          "title": "WebMCP Tools Scoped to a Component",
+          "guide": "demos/09-webmcp/ng-webmcp/public/markdown/webmcp-in-components.md"
+        },
+        {
+          "title": "Form as an Agent Tool",
+          "guide": "demos/09-webmcp/ng-webmcp/public/markdown/webmcp-form-tool.md"
+        },
+        {
+          "title": "WebMCP Store Tools",
+          "guide": "demos/09-webmcp/ng-webmcp/public/markdown/webmcp-store.md"
+        },
+        {
+          "title": "Navigation as WebMCP Tools",
+          "guide": "demos/09-webmcp/ng-webmcp/public/markdown/webmcp-navigation.md"
+        },
+        {
+          "title": "WebMCP E2E",
+          "guide": "demos/09-webmcp/ng-webmcp/public/markdown/webmcp-e2e.md"
+        }
+      ],
+      "labs": [
+        {
+          "title": "Expose the Workbench as Agent Tools",
+          "guide": "labs/lab-09/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "id": "10-optimize-compliance",
+      "title": "Performance and Compliance",
+      "knowledge": "demos/10-optimize-compliance/readme.md",
+      "slides": [],
+      "topics": [],
+      "demos": [
+        {
+          "title": "Audit Core Web Vitals",
+          "guide": "demos/10-optimize-compliance/optimize-angular/public/markdown/web-vitals.md"
+        },
+        {
+          "title": "Profile with Angular DevTools",
+          "guide": "demos/10-optimize-compliance/optimize-angular/public/markdown/devtools-profiling.md"
+        },
+        {
+          "title": "Optimize Bundles with Rolldown",
+          "guide": "demos/10-optimize-compliance/optimize-angular/public/markdown/bundles.md"
+        },
+        {
+          "title": "Defer Non-Critical Views",
+          "guide": "demos/10-optimize-compliance/optimize-angular/public/markdown/defer-views.md"
+        },
+        {
+          "title": "Compare Defer Triggers",
+          "guide": "demos/10-optimize-compliance/optimize-angular/public/markdown/defer-by-trigger.md"
+        },
+        {
+          "title": "Zoneless Change Detection",
+          "guide": "demos/10-optimize-compliance/optimize-angular/public/markdown/zoneless.md"
+        },
+        {
+          "title": "Configure Zoneless Change Detection",
+          "guide": "demos/10-optimize-compliance/optimize-angular/public/markdown/configure-zoneless.md"
+        },
+        {
+          "title": "Virtual Scroll Large Lists",
+          "guide": "demos/10-optimize-compliance/optimize-angular/public/markdown/virtual-scroll.md"
+        },
+        {
+          "title": "Optimize Images",
+          "guide": "demos/10-optimize-compliance/optimize-angular/public/markdown/optimized-img.md"
+        },
+        {
+          "title": "Build Accessible UI",
+          "guide": "demos/10-optimize-compliance/optimize-angular/public/markdown/a11y.md"
+        },
+        {
+          "title": "Harden with Strict CSP",
+          "guide": "demos/10-optimize-compliance/optimize-angular/public/markdown/auto-csp.md"
+        },
+        {
+          "title": "Gate Third-Party Content",
+          "guide": "demos/10-optimize-compliance/optimize-angular/public/markdown/consent-privacy.md"
+        },
+        {
+          "title": "Load Scripts After Consent",
+          "guide": "demos/10-optimize-compliance/optimize-angular/public/markdown/consent-gated-scripts.md"
+        },
+        {
+          "title": "Audit Dependencies and Licenses",
+          "guide": "demos/10-optimize-compliance/optimize-angular/public/markdown/license-audit.md"
+        },
+        {
+          "title": "Gate the Pull Request",
+          "guide": "demos/10-optimize-compliance/optimize-angular/public/markdown/compliance-gates.md"
+        }
+      ],
+      "labs": [
+        {
+          "title": "Measure the Workbench and Gate What You Fixed",
+          "guide": "labs/lab-10/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "id": "11-ssr",
+      "title": "Hybrid Rendering: SSR, Prerendering and Incremental Hydration",
+      "knowledge": "demos/11-ssr/readme.md",
+      "slides": [],
+      "topics": [],
+      "demos": [
+        {
+          "title": "Server Routes & Render Modes",
+          "guide": "demos/11-ssr/food-shop-ssr/public/markdown/server-routes.md"
+        },
+        {
+          "title": "Express 5 & AngularNodeAppEngine",
+          "guide": "demos/11-ssr/food-shop-ssr/public/markdown/node-app-engine.md"
+        },
+        {
+          "title": "Incremental Hydration Triggers",
+          "guide": "demos/11-ssr/food-shop-ssr/public/markdown/incremental-hydration.md"
+        },
+        {
+          "title": "State Transfer Cache",
+          "guide": "demos/11-ssr/food-shop-ssr/public/markdown/transfer-cache.md"
+        },
+        {
+          "title": "Route Params as Signal Inputs",
+          "guide": "demos/11-ssr/food-shop-ssr/public/markdown/route-params-signals.md"
+        },
+        {
+          "title": "CSR vs SSR Measured Delta",
+          "guide": "demos/11-ssr/food-shop-ssr/public/markdown/csr-vs-ssr-delta.md"
+        }
+      ],
+      "labs": [
+        {
+          "title": "Choose a Render Mode per Route",
+          "guide": "labs/lab-11/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "id": "12-agentic-devops",
+      "title": "Agentic Angular DevOps",
+      "knowledge": "demos/12-agentic-devops/readme.md",
+      "slides": [],
+      "topics": [
+        {
+          "id": "12-agentic-devops/01-devops-agent",
+          "title": "The Deployment Agent"
+        },
+        {
+          "id": "12-agentic-devops/02-ssh-deployment",
+          "title": "Deploy a Container Stack to an Ubuntu Host over SSH"
+        },
+        {
+          "id": "12-agentic-devops/03-agentic-optimization",
+          "title": "Agentic Optimization: Web Vitals and SEO"
+        }
+      ],
+      "demos": [
+        {
+          "title": "The Deployment Agent",
+          "guide": "demos/12-agentic-devops/01-devops-agent/readme.md"
+        },
+        {
+          "title": "Build a Deployment Agent and Prove Its Deploy Loop",
+          "guide": "demos/12-agentic-devops/01-devops-agent/demo-deploy-with-devops-agent.md"
+        },
+        {
+          "title": "Deploy a Container Stack to an Ubuntu Host over SSH",
+          "guide": "demos/12-agentic-devops/02-ssh-deployment/readme.md"
+        },
+        {
+          "title": "Bootstrap and Harden an Ubuntu Host over SSH",
+          "guide": "demos/12-agentic-devops/02-ssh-deployment/demo-bootstrap-and-harden.md"
+        },
+        {
+          "title": "Ship the App with Compose, Caddy and TLS",
+          "guide": "demos/12-agentic-devops/02-ssh-deployment/demo-compose-caddy-tls.md"
+        },
+        {
+          "title": "Agentic Optimization: Web Vitals and SEO",
+          "guide": "demos/12-agentic-devops/03-agentic-optimization/readme.md"
+        },
+        {
+          "title": "Optimize a Site on the Box with Agentic SEO and Lighthouse CI",
+          "guide": "demos/12-agentic-devops/03-agentic-optimization/demo-agentic-seo-optimization.md"
+        }
+      ],
+      "labs": [
+        {
+          "title": "Deploy the Workbench to an Ubuntu Box over SSH",
+          "guide": "labs/lab-12/readme.md"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "id": "13-oauth",
+      "title": "OAuth for Angular",
+      "knowledge": "demos/13-oauth/readme.md",
+      "slides": [],
+      "topics": [],
+      "demos": [
+        {
+          "title": "OAuth 2.0 and OpenID Connect",
+          "guide": "demos/13-oauth/ng-oauth/public/markdown/oauth-oidc.md"
+        },
+        {
+          "title": "Reading a JWT",
+          "guide": "demos/13-oauth/ng-oauth/public/markdown/jwt-anatomy.md"
+        },
+        {
+          "title": "Bearer Tokens on HttpClient",
+          "guide": "demos/13-oauth/ng-oauth/public/markdown/bearer-requests.md"
+        },
+        {
+          "title": "Functional Auth Interceptor",
+          "guide": "demos/13-oauth/ng-oauth/public/markdown/auth-interceptor.md"
+        },
+        {
+          "title": "Auth State in a SignalStore",
+          "guide": "demos/13-oauth/ng-oauth/public/markdown/auth-store.md"
+        },
+        {
+          "title": "Guarding Routes with canMatch",
+          "guide": "demos/13-oauth/ng-oauth/public/markdown/auth-guard.md"
+        },
+        {
+          "title": "The Sign-In Round Trip",
+          "guide": "demos/13-oauth/ng-oauth/public/markdown/app-auth-flow.md"
+        },
+        {
+          "title": "Firebase Authentication",
+          "guide": "demos/13-oauth/ng-oauth/public/markdown/firebase-auth.md"
+        },
+        {
+          "title": "Microsoft Entra ID with MSAL Angular",
+          "guide": "demos/13-oauth/ng-oauth/public/markdown/entra-msal.md"
+        },
+        {
+          "title": "MSAL vs Easy Auth",
+          "guide": "demos/13-oauth/ng-oauth/public/markdown/msal-vs-easy-auth.md"
+        }
+      ],
+      "labs": []
+    }
+  ]
+}
