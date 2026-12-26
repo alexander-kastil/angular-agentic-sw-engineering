@@ -23,7 +23,8 @@
       }
     ],
     "durationDays": 5,
-    "image": "https://integrations.at/images/class-pictures/angular-agentic-swe.webp"
+    "image": "https://integrations.at/images/class-pictures/angular-agentic-swe-v2.webp",
+    "banner": "https://integrations.at/images/class-pictures/angular-agentic-swe.banner.webp"
   },
   "deployment": {
     "title": "General deployment",
