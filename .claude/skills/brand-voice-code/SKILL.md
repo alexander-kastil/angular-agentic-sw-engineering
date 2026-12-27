@@ -1,7 +1,7 @@
 ---
 name: brand-voice-code
 description: >
-  House voice for the Angular Agentic Software Engineering course repository: module readmes,
+  House voice for the Angular for Agentic Software Engineers course repository: module readmes,
   demo guides and lab guides. Written for experienced Angular developers, hands-on and technical,
   no marketing register. Use before shipping any readme.md, demo-<slug>.md or lab guide, and
   whenever create-class calls for a brand-voice pass. Trigger on: brand voice, voice check,
@@ -9,7 +9,7 @@ description: >
   prose, course voice, house style, rewrite for the audience.
 ---
 
-# Brand voice: Angular Agentic Software Engineering
+# Brand voice: Angular for Agentic Software Engineers
 
 The reader is an experienced Angular developer who has shipped applications and is here for
 Angular 22 and for working with agents. They do not need to be sold the topic and they notice

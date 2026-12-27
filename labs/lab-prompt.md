@@ -11,7 +11,7 @@ Use that skill for this entire job, and read its leaves before writing anything:
 Follow those files. Do not paraphrase a leaf into your own brief, and do not invent a process
 they do not describe. Nothing in create-class says write a workflow script, so do not write one.
 
-Job: build labs 1 to 12 for the Angular Agentic Software Engineering course at
+Job: build labs 1 to 12 for the Angular for Agentic Software Engineers course at
 `D:\git-classes\angular-agentic-swe`. Work lab by lab. Do not start lab N+1 until lab N is
 finished and proven.
 
