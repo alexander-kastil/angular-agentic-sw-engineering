@@ -45,7 +45,6 @@
       ],
       "knowledge": "demos/01-agentic-dev/readme.md",
       "slides": [],
-      "topics": [],
       "demos": [
         {
           "title": "Angular CLI MCP Server",
@@ -93,7 +92,6 @@
       ],
       "knowledge": "demos/02-signals/readme.md",
       "slides": [],
-      "topics": [],
       "demos": [
         {
           "title": "Signals Basics",
@@ -177,7 +175,6 @@
       ],
       "knowledge": "demos/03-components/readme.md",
       "slides": [],
-      "topics": [],
       "demos": [
         {
           "title": "Control Flow and Template Syntax",
@@ -253,7 +250,6 @@
       ],
       "knowledge": "demos/04-signal-forms/readme.md",
       "slides": [],
-      "topics": [],
       "demos": [
         {
           "title": "Fields, Values & State",
@@ -361,7 +357,6 @@
       ],
       "knowledge": "demos/05-reactive/readme.md",
       "slides": [],
-      "topics": [],
       "demos": [
         {
           "title": "Subscribe vs Stream vs Signal",
@@ -417,7 +412,6 @@
       ],
       "knowledge": "demos/06-ngrx-signals/readme.md",
       "slides": [],
-      "topics": [],
       "demos": [
         {
           "title": "SignalStore App State",
@@ -489,7 +483,6 @@
       ],
       "knowledge": "demos/07-routing-app-init/readme.md",
       "slides": [],
-      "topics": [],
       "demos": [
         {
           "title": "App Initialization and inject()",
@@ -581,7 +574,6 @@
       ],
       "knowledge": "demos/08-testing/readme.md",
       "slides": [],
-      "topics": [],
       "demos": [
         {
           "title": "Karma to Vitest Migration",
@@ -673,7 +665,6 @@
       ],
       "knowledge": "demos/09-webmcp/readme.md",
       "slides": [],
-      "topics": [],
       "demos": [
         {
           "title": "WebMCP Counterpart",
@@ -725,7 +716,6 @@
       ],
       "knowledge": "demos/10-optimize-compliance/readme.md",
       "slides": [],
-      "topics": [],
       "demos": [
         {
           "title": "Audit Core Web Vitals",
@@ -809,7 +799,6 @@
       ],
       "knowledge": "demos/11-ssr/readme.md",
       "slides": [],
-      "topics": [],
       "demos": [
         {
           "title": "Server Routes & Render Modes",
@@ -914,7 +903,6 @@
       ],
       "knowledge": "demos/13-oauth/readme.md",
       "slides": [],
-      "topics": [],
       "demos": [
         {
           "title": "OAuth 2.0 and OpenID Connect",
