@@ -35,6 +35,14 @@
       "number": 1,
       "id": "01-agentic-dev",
       "title": "Agentic Angular Software Engineering",
+      "topics": [
+        { "id": "01-agentic-dev/connect-your-agent-to-the-angular-cli-mcp-server", "title": "Connect your agent to the Angular CLI MCP server" },
+        { "id": "01-agentic-dev/write-harness-files-that-shape-every-turn", "title": "Write harness files that shape every turn" },
+        { "id": "01-agentic-dev/package-angular-knowledge-as-agent-skills", "title": "Package Angular knowledge as agent skills" },
+        { "id": "01-agentic-dev/route-angular-work-to-a-specialized-subagent", "title": "Route Angular work to a specialized subagent" },
+        { "id": "01-agentic-dev/enforce-rules-with-hooks-and-quality-gates", "title": "Enforce rules with hooks and quality gates" },
+        { "id": "01-agentic-dev/expose-the-running-app-to-a-browser-agent", "title": "Expose the running app to a browser agent" }
+      ],
       "knowledge": "demos/01-agentic-dev/readme.md",
       "slides": [],
       "topics": [],
@@ -75,6 +83,14 @@
       "number": 2,
       "id": "02-signals",
       "title": "Mastering Signals",
+      "topics": [
+        { "id": "02-signals/reactive-state-with-signal-computed-and-effect", "title": "Reactive state with signal, computed and effect" },
+        { "id": "02-signals/component-inputs-and-two-way-binding-with-input-and-model", "title": "Component inputs and two-way binding with input and model" },
+        { "id": "02-signals/writable-derived-state-with-linkedsignal", "title": "Writable derived state with linkedSignal" },
+        { "id": "02-signals/load-chain-and-debounce-requests-with-httpresource", "title": "Load, chain and debounce requests with httpResource" },
+        { "id": "02-signals/bridge-rxjs-and-signals-with-tosignal-and-rxresource", "title": "Bridge RxJS and signals with toSignal and rxResource" },
+        { "id": "02-signals/read-the-signal-graph-in-angular-devtools", "title": "Read the signal graph in Angular DevTools" }
+      ],
       "knowledge": "demos/02-signals/readme.md",
       "slides": [],
       "topics": [],
@@ -151,6 +167,14 @@
       "number": 3,
       "id": "03-components",
       "title": "Component Composition and Signal Queries",
+      "topics": [
+        { "id": "03-components/control-flow-and-defer-in-modern-templates", "title": "Control flow and @defer in modern templates" },
+        { "id": "03-components/content-projection-and-directive-composition", "title": "Content projection and directive composition" },
+        { "id": "03-components/signal-queries-without-lifecycle-hooks", "title": "Signal queries without lifecycle hooks" },
+        { "id": "03-components/accessible-widgets-with-angular-aria", "title": "Accessible widgets with @angular/aria" },
+        { "id": "03-components/dynamic-components-with-creation-time-bindings", "title": "Dynamic components with creation-time bindings" },
+        { "id": "03-components/refactor-an-ngmodule-era-component-with-an-agent", "title": "Refactor an NgModule-era component with an agent" }
+      ],
       "knowledge": "demos/03-components/readme.md",
       "slides": [],
       "topics": [],
@@ -219,6 +243,14 @@
       "number": 4,
       "id": "04-signal-forms",
       "title": "Signal Forms",
+      "topics": [
+        { "id": "04-signal-forms/build-a-form-from-a-model-and-schema", "title": "Build a form from a model and schema" },
+        { "id": "04-signal-forms/validate-across-fields-dates-and-the-server", "title": "Validate across fields, dates and the server" },
+        { "id": "04-signal-forms/nested-objects-form-arrays-and-conditional-fields", "title": "Nested objects, form arrays and conditional fields" },
+        { "id": "04-signal-forms/custom-controls-with-formvaluecontrol", "title": "Custom controls with FormValueControl" },
+        { "id": "04-signal-forms/dynamic-forms-from-a-json-descriptor", "title": "Dynamic forms from a JSON descriptor" },
+        { "id": "04-signal-forms/migrate-from-reactive-forms-to-signal-forms", "title": "Migrate from Reactive Forms to Signal Forms" }
+      ],
       "knowledge": "demos/04-signal-forms/readme.md",
       "slides": [],
       "topics": [],
@@ -319,6 +351,14 @@
       "number": 5,
       "id": "05-reactive",
       "title": "RxJS Where It Still Matters",
+      "topics": [
+        { "id": "05-reactive/subscribe-stream-or-signal-which-to-choose", "title": "Subscribe, stream or signal: which to choose" },
+        { "id": "05-reactive/choose-between-switchmap-mergemap-concatmap-and-exhaustmap", "title": "Choose between switchMap, mergeMap, concatMap and exhaustMap" },
+        { "id": "05-reactive/combine-streams-with-combinelatest-forkjoin-and-merge", "title": "Combine streams with combineLatest, forkJoin and merge" },
+        { "id": "05-reactive/retry-and-recover-with-a-custom-operator", "title": "Retry and recover with a custom operator" },
+        { "id": "05-reactive/cross-between-rxjs-and-signals-both-ways", "title": "Cross between RxJS and signals both ways" },
+        { "id": "05-reactive/migrate-a-behaviorsubject-store-to-signals", "title": "Migrate a BehaviorSubject store to signals" }
+      ],
       "knowledge": "demos/05-reactive/readme.md",
       "slides": [],
       "topics": [],
@@ -367,6 +407,14 @@
       "number": 6,
       "id": "06-ngrx-signals",
       "title": "State Management with NgRx SignalStore",
+      "topics": [
+        { "id": "06-ngrx-signals/model-state-with-withstate-withcomputed-and-withmethods", "title": "Model state with withState, withComputed and withMethods" },
+        { "id": "06-ngrx-signals/manage-collections-from-a-rest-api-with-withentities", "title": "Manage collections from a REST API with withEntities" },
+        { "id": "06-ngrx-signals/keep-derived-state-writable-with-withlinkedstate", "title": "Keep derived state writable with withLinkedState" },
+        { "id": "06-ngrx-signals/build-reusable-store-features-with-signalstorefeature", "title": "Build reusable store features with signalStoreFeature" },
+        { "id": "06-ngrx-signals/decouple-intent-from-state-with-events", "title": "Decouple intent from state with events" },
+        { "id": "06-ngrx-signals/migrate-classic-ngrx-to-signalstore-with-an-agent", "title": "Migrate classic NgRx to SignalStore with an agent" }
+      ],
       "knowledge": "demos/06-ngrx-signals/readme.md",
       "slides": [],
       "topics": [],
@@ -431,6 +479,14 @@
       "number": 7,
       "id": "07-routing-app-init",
       "title": "Advanced Routing and App Initialization",
+      "topics": [
+        { "id": "07-routing-app-init/load-configuration-before-the-first-render", "title": "Load configuration before the first render" },
+        { "id": "07-routing-app-init/chain-interceptors-for-auth-retries-and-errors", "title": "Chain interceptors for auth, retries and errors" },
+        { "id": "07-routing-app-init/bind-route-parameters-straight-into-signal-inputs", "title": "Bind route parameters straight into signal inputs" },
+        { "id": "07-routing-app-init/protect-and-preload-lazy-routes", "title": "Protect and preload lazy routes" },
+        { "id": "07-routing-app-init/keep-store-state-in-the-url", "title": "Keep store state in the URL" },
+        { "id": "07-routing-app-init/animate-navigation-with-view-transitions", "title": "Animate navigation with View Transitions" }
+      ],
       "knowledge": "demos/07-routing-app-init/readme.md",
       "slides": [],
       "topics": [],
@@ -515,6 +571,14 @@
       "number": 8,
       "id": "08-testing",
       "title": "Advanced Testing with Vitest and Playwright",
+      "topics": [
+        { "id": "08-testing/move-from-karma-to-vitest", "title": "Move from Karma to Vitest" },
+        { "id": "08-testing/test-components-with-signal-inputs-and-outputs", "title": "Test components with signal inputs and outputs" },
+        { "id": "08-testing/test-http-calls-httpresource-and-error-paths", "title": "Test HTTP calls, httpResource and error paths" },
+        { "id": "08-testing/test-signal-forms-and-a-signalstore", "title": "Test Signal Forms and a SignalStore" },
+        { "id": "08-testing/end-to-end-tests-with-playwright", "title": "End-to-end tests with Playwright" },
+        { "id": "08-testing/prove-ai-written-specs-with-a-mutation-round", "title": "Prove AI-written specs with a mutation round" }
+      ],
       "knowledge": "demos/08-testing/readme.md",
       "slides": [],
       "topics": [],
@@ -599,6 +663,14 @@
       "number": 9,
       "id": "09-webmcp",
       "title": "WebMCP: The Agentic Web",
+      "topics": [
+        { "id": "09-webmcp/let-the-page-declare-its-own-agent-tools", "title": "Let the page declare its own agent tools" },
+        { "id": "09-webmcp/expose-signals-and-components-as-tools", "title": "Expose signals and components as tools" },
+        { "id": "09-webmcp/let-an-agent-fill-a-signal-form", "title": "Let an agent fill a Signal Form" },
+        { "id": "09-webmcp/share-store-methods-and-navigation-with-an-agent", "title": "Share store methods and navigation with an agent" },
+        { "id": "09-webmcp/decide-which-tools-an-agent-must-not-get", "title": "Decide which tools an agent must not get" },
+        { "id": "09-webmcp/test-the-tools-the-way-an-agent-calls-them", "title": "Test the tools the way an agent calls them" }
+      ],
       "knowledge": "demos/09-webmcp/readme.md",
       "slides": [],
       "topics": [],
@@ -643,6 +715,14 @@
       "number": 10,
       "id": "10-optimize-compliance",
       "title": "Performance and Compliance",
+      "topics": [
+        { "id": "10-optimize-compliance/measure-core-web-vitals-and-profile-with-angular-devtools", "title": "Measure Core Web Vitals and profile with Angular DevTools" },
+        { "id": "10-optimize-compliance/shrink-bundles-with-rolldown-budgets-and-defer", "title": "Shrink bundles with Rolldown, budgets and @defer" },
+        { "id": "10-optimize-compliance/zoneless-change-detection-virtual-scroll-and-ngoptimizedimag", "title": "Zoneless change detection, virtual scroll and NgOptimizedImage" },
+        { "id": "10-optimize-compliance/meet-wcag-2-2-aa-with-accessible-ui", "title": "Meet WCAG 2.2 AA with accessible UI" },
+        { "id": "10-optimize-compliance/strict-csp-and-consent-before-third-party-scripts", "title": "Strict CSP and consent before third-party scripts" },
+        { "id": "10-optimize-compliance/gate-the-pull-request-on-budgets-and-audits", "title": "Gate the pull request on budgets and audits" }
+      ],
       "knowledge": "demos/10-optimize-compliance/readme.md",
       "slides": [],
       "topics": [],
@@ -719,6 +799,14 @@
       "number": 11,
       "id": "11-ssr",
       "title": "Hybrid Rendering: SSR, Prerendering and Incremental Hydration",
+      "topics": [
+        { "id": "11-ssr/choose-a-render-mode-for-every-route", "title": "Choose a render mode for every route" },
+        { "id": "11-ssr/prerender-parameterized-routes-at-build-time", "title": "Prerender parameterized routes at build time" },
+        { "id": "11-ssr/serve-the-app-with-express-5-and-angularnodeappengine", "title": "Serve the app with Express 5 and AngularNodeAppEngine" },
+        { "id": "11-ssr/hydrate-page-parts-on-demand-with-defer", "title": "Hydrate page parts on demand with @defer" },
+        { "id": "11-ssr/stop-the-browser-refetching-server-data", "title": "Stop the browser refetching server data" },
+        { "id": "11-ssr/measure-client-side-against-server-side-rendering", "title": "Measure client-side against server-side rendering" }
+      ],
       "knowledge": "demos/11-ssr/readme.md",
       "slides": [],
       "topics": [],
@@ -816,6 +904,14 @@
       "number": 13,
       "id": "13-oauth",
       "title": "OAuth for Angular",
+      "topics": [
+        { "id": "13-oauth/oauth-2-0-openid-connect-and-pkce-for-spas", "title": "OAuth 2.0, OpenID Connect and PKCE for SPAs" },
+        { "id": "13-oauth/read-a-jwt-and-know-its-limits", "title": "Read a JWT and know its limits" },
+        { "id": "13-oauth/send-bearer-tokens-only-to-allowed-apis", "title": "Send bearer tokens only to allowed APIs" },
+        { "id": "13-oauth/hold-the-session-in-a-signalstore", "title": "Hold the session in a SignalStore" },
+        { "id": "13-oauth/guard-routes-and-return-after-sign-in", "title": "Guard routes and return after sign-in" },
+        { "id": "13-oauth/sign-in-with-firebase-or-microsoft-entra-id", "title": "Sign in with Firebase or Microsoft Entra ID" }
+      ],
       "knowledge": "demos/13-oauth/readme.md",
       "slides": [],
       "topics": [],
