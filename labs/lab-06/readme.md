@@ -13,7 +13,7 @@ repository root and `npm` commands in the app folder. The finished result is in
 [`l06-secrets-vault-solution/`](./l06-secrets-vault-solution/).
 
 ```bash
-cd labs/lab-06/l06-secrets-vault-starter
+cd l06-secrets-vault-starter
 npm install
 npm start
 ```

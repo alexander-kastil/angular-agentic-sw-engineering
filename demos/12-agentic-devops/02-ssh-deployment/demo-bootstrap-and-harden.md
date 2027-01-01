@@ -11,7 +11,7 @@ The box is a container running `sshd` on your own machine, standing in for a VM.
 ## Setup
 
 ```bash
-cd demos/12-agentic-devops/02-ssh-deployment/box-stack
+cd ../02-ssh-deployment/box-stack
 claude
 ```
 
@@ -223,13 +223,13 @@ Expected result: refused. Right now that costs you nothing, because root and pas
 So prove the real key now, in a **second terminal that you leave open** for the rest of the step:
 
 ```bash
-cd demos/12-agentic-devops/02-ssh-deployment/box-stack
+cd ../02-ssh-deployment/box-stack
 ssh -p 2222 -i target-box/keys/box_key -o IdentitiesOnly=yes \
     -o UserKnownHostsFile=/dev/null -o StrictHostKeyChecking=no deploy@localhost
 ```
 
 ```powershell
-cd demos/12-agentic-devops/02-ssh-deployment/box-stack
+cd ../02-ssh-deployment/box-stack
 ssh -p 2222 -i target-box/keys/box_key -o IdentitiesOnly=yes -o UserKnownHostsFile=NUL -o StrictHostKeyChecking=no deploy@localhost
 ```
 
@@ -332,6 +332,6 @@ One honest limit of this rule set: it governs traffic to the host's own listener
 - [Install Docker Engine on Ubuntu](https://docs.docker.com/engine/install/ubuntu/): the apt repository procedure used in Step 5, and why the convenience script is a bootstrap-only tool
 - [Docker post-installation steps](https://docs.docker.com/engine/install/linux-postinstall/): the `docker` group and running the daemon as a non-root user
 - [Ubuntu firewall documentation](https://documentation.ubuntu.com/server/how-to/security/firewalls/): `ufw` defaults, rule syntax and status output
-- [Automatic security updates](https://help.ubuntu.com/community/AutomaticSecurityUpdates): what `unattended-upgrades` installs unattended and what it deliberately leaves alone
+- [Automatic security updates](https://documentation.ubuntu.com/server/how-to/software/automatic-updates/): what `unattended-upgrades` installs unattended and what it deliberately leaves alone
 - [Claude Code settings and permissions](https://code.claude.com/docs/en/settings): scoping the shell verbs an agent may use against a live host
 

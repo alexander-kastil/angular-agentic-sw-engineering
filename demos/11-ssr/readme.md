@@ -44,7 +44,7 @@ the prerender and the running app all still work. Any other URL is rethrown unch
 ## Quick Start
 
 ```bash
-cd demos/11-ssr/food-shop-ssr
+cd food-shop-ssr
 npm install
 npm run api      # json-server on http://localhost:3010, serves /demos and /food
 npm start        # http://localhost:4200 for the shop, /demos for the demo browser
@@ -294,7 +294,7 @@ signal until the microtask queue drains, and the assertion sees the empty branch
 ## Verifying the Build
 
 ```bash
-cd demos/11-ssr/food-shop-ssr
+cd food-shop-ssr
 npm run build
 ```
 
@@ -358,7 +358,7 @@ fix.
 ## Related Topics
 
 - [Angular Hybrid Rendering](https://angular.dev/guide/hybrid-rendering)
-- [Server Route Configuration](https://angular.dev/guide/hybrid-rendering#server-route-configuration)
+- [Server Route Configuration](https://angular.dev/guide/ssr#configuring-server-routes)
 - [Incremental Hydration](https://angular.dev/guide/incremental-hydration)
 - [Preventing SSRF](https://angular.dev/best-practices/security#preventing-server-side-request-forgery-ssrf)
 - [ngOptimizedImage](https://angular.dev/guide/image-optimization)

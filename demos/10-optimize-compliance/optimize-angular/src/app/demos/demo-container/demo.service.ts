@@ -1,5 +1,5 @@
-import { Injectable, inject } from '@angular/core';
-import { HttpClient } from '@angular/common/http';
+import { Injectable, computed, inject } from '@angular/core';
+import { HttpClient, httpResource } from '@angular/common/http';
 import { Observable } from 'rxjs';
 import { DemoItem } from './demo-item.model';
 import { environment } from '../../../environments/environment';
@@ -9,6 +9,14 @@ import { environment } from '../../../environments/environment';
 })
 export class DemoService {
     private http = inject(HttpClient);
+
+    readonly demosResource = httpResource<DemoItem[]>(() => `${environment.api}demos`, {
+        defaultValue: [],
+    });
+
+    readonly demos = computed(() =>
+        [...this.demosResource.value()].sort((a, b) => a.sortOrder - b.sortOrder)
+    );
 
     getDemos(): Observable<DemoItem[]> {
         return this.http.get<DemoItem[]>(`${environment.api}demos`);

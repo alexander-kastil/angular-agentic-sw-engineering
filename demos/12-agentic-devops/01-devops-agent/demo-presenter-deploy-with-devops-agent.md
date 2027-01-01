@@ -83,7 +83,7 @@ the deployment cannot proceed without it, and whether it runs on my machine or
 on the box.
 ```
 
-**Result:** exactly one rule joins `.claude/agents/ssh-deploy-agent.md` in [`box-stack/`](../02-ssh-deployment/box-stack), `"Bash(scp:*)"`, the deny list gains nothing, and the re-run gets the stack file onto the box
+**Result:** exactly one rule joins `.claude/settings.json` in [`box-stack/`](../02-ssh-deployment/box-stack), `"Bash(scp:*)"`, the deny list gains nothing, and the re-run gets the stack file onto the box
 
 ```text
 total 12
@@ -107,7 +107,7 @@ bash: line 1: docker: command not found
    laptop; on a real VM they do not exist at all.
 ```
 
-**Result:** those four lines are appended to the body of `.claude/agents/ssh-deploy-agent.md` in [`box-stack/`](../02-ssh-deployment/box-stack), which now carries four allow rules and one body rule.
+**Result:** those four lines are appended to the body of `.claude/agents/ssh-deploy-agent.md` in [`box-stack/`](../02-ssh-deployment/box-stack), which now carries one body rule; `.claude/settings.json` carries four allow rules.
 
 **Gotcha:** no allowlist entry can tell a legitimate `docker` command apart from one reaching into the local emulator, which is why this lands as prose rather than a pattern.
 

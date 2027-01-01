@@ -1,6 +1,6 @@
 # Angular for Agentic Software Engineers
 
-Companion Material for Class Delivery by [Alexander Kastil](https://www.integrations.at/kontakt-impressum.aspx)
+Companion Material for Class Delivery by [Alexander Kastil](https://integrations.at/compliance/impressum/)
 
 This workshop is for experienced Angular developers who want to master modern Angular development and learn to work with AI agents as a natural part of their daily workflow. Over twelve modules you will build real Angular v22 applications using standalone components, signal-based state, signal queries, and inject-based dependency injection throughout. Every concept is introduced through working demos that you can run, extend, and experiment with.
 

@@ -11,7 +11,7 @@ Budget twenty minutes; Docker is the only thing you need installed, and there is
 ## Setup
 
 ```bash
-cd demos/12-agentic-devops/02-ssh-deployment/box-stack
+cd ../02-ssh-deployment/box-stack
 ssh-keygen -t ed25519 -f target-box/keys/box_key -N "" -C "box-demo"
 docker compose -f target-box/docker-compose.yml up -d --build
 claude
@@ -178,11 +178,12 @@ on the box.
 ```text
 Two changes, and nothing else.
 
-1. In .claude/agents/ssh-deploy-agent.md add exactly one rule to permissions.allow:
+1. In .claude/settings.json add exactly one rule to permissions.allow:
      "Bash(scp:*)"
    Leave every other rule as it is, and add nothing to the deny list.
 
-2. Append this rule to the body, because a verb-level allowlist cannot express it:
+2. Append this rule to the body of .claude/agents/ssh-deploy-agent.md, because a
+   verb-level allowlist cannot express it:
 
    Reach the box only over ssh and scp. Never touch the box through my local
    Docker daemon, never exec into the container that hosts it, and never read
@@ -192,7 +193,7 @@ Two changes, and nothing else.
 Then re-run the deployment with the same four steps.
 ```
 
-**Expected Outcome:** The agent file has four allow rules (`ssh`, `scp`, `git`, `ls`) and one new body rule. The re-run gets past file placement: `ssh` into the box yourself and the Compose file is there.
+**Expected Outcome:** `.claude/settings.json` has four allow rules (`ssh`, `scp`, `git`, `ls`) and the agent file one new body rule. The re-run gets past file placement: `ssh` into the box yourself and the Compose file is there.
 
 ```bash
 export BOX='ssh -p 2222 -i target-box/keys/box_key -o IdentitiesOnly=yes -o UserKnownHostsFile=/dev/null -o StrictHostKeyChecking=no'
@@ -354,7 +355,7 @@ Your `status` may come back `failure` instead of `partial` and the wording of `s
 
 | Command | Usage |
 |---|---|
-| `/agents` | Confirm `ssh-deploy-agent` was picked up from this folder, and open its definition to add the one allow rule in Step 3 |
+| `/agents` | Confirm `ssh-deploy-agent` was picked up from this folder, and open its definition to add the one body rule in Step 3 |
 | `/permissions` | Read the effective `allow` and `deny` rules before answering a permission prompt, so you widen one verb rather than the whole shell |
 | `/context` | Check the window before the Step 5 re-run, because SSH transcripts and `docker` output fill it faster than application work |
 | `/rewind` | Undo a bad edit to the agent file; remember it restores your files and the conversation, never the box |

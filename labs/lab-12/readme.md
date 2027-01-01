@@ -22,7 +22,7 @@ rather than at the repository root: step 5 writes a subagent, and `.claude/agent
 directory the session was launched in.
 
 ```bash
-cd labs/lab-12/l12-secrets-vault-starter
+cd l12-secrets-vault-starter
 npm install
 claude
 ```

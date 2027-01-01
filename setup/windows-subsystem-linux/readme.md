@@ -32,11 +32,11 @@ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/master/install.sh | bash
 sudo apt-get install build-essential
 ```
 
-Install & use Node 16.x using NVM:
+Install & use Node 22.x using NVM:
 
 ```bash
-nvm install 16.15.0
-nvm use 16.15.0
+nvm install 22
+nvm use 22
 ```
 
 Install Angular CLI:

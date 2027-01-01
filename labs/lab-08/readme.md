@@ -14,7 +14,7 @@ repository root and `npm` commands in the app folder. The finished result is in
 The auth-enabled container from lab 7 must be running.
 
 ```bash
-cd labs/lab-08/l08-secrets-vault-starter
+cd l08-secrets-vault-starter
 npm install
 npm start
 ```

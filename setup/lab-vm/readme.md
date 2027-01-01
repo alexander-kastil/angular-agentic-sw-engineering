@@ -3,7 +3,7 @@
 Execute `create-lab-vm.azcli` or run the following remote script in Cloud Shell
 
 ```bash
-curl https://raw.githubusercontent.com/arambazamba/ng-adv/main/setup/lab-vm/create-lab-vm.azcli | bash
+curl https://raw.githubusercontent.com/alexander-kastil/angular-for-agentic-software-engineers/master/setup/lab-vm/create-lab-vm.azcli | bash
 ```
 
 ![create-labvm](_images/create-lab-vm.jpg)
@@ -27,7 +27,7 @@ az vm create -g $grp -n $vmname --admin-username $user --admin-password $pwd \
 
 Connect to VM:
 
-Go to Ressource Group `az-lab` and connect to VM using RDP and the credentials that you have used in the script:
+Go to Ressource Group `ng-adv` and connect to VM using RDP and the credentials that you have used in the script:
 
 Download RDP File:
 

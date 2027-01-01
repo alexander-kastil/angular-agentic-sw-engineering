@@ -25,7 +25,7 @@ That last call now answers `401 Unauthorized`, which is what the rest of the lab
 two seeded users are `owner` / `Owner#Vault2026!` and `customer` / `Customer#Vault2026!`.
 
 ```bash
-cd labs/lab-07/l07-secrets-vault-starter
+cd l07-secrets-vault-starter
 npm install
 npm start
 ```

@@ -15,7 +15,7 @@ To install Software run the script `setup-angular-dev.ps1` from an elevated Powe
 
 ```powershell
 Set-ExecutionPolicy Bypass -Scope Process -Force;
-Invoke-Expression ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/arambazamba/ng-adv/main/setup/setup-angular-dev.ps1'))
+Invoke-Expression ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/alexander-kastil/angular-for-agentic-software-engineers/master/setup/setup-angular-dev.ps1'))
 ```
 
 > Note: This script will run for approx 15 min. 
@@ -31,13 +31,13 @@ gh auth login
 Fork the class repository:
 
 ```bash
-gh repo fork https://github.com/arambazamba/ng-adv/
+gh repo fork https://github.com/alexander-kastil/angular-for-agentic-software-engineers/
 ```
 
 Download the forked repository:
 
 ```bash 
-gh repo clone https://github.com/<USERNAME>/ng-adv/
+gh repo clone https://github.com/<USERNAME>/angular-for-agentic-software-engineers/
 ```
 
 Set User and E-Mail:

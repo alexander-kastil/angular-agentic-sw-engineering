@@ -13,7 +13,7 @@ The box is still the container from [Bootstrap and Harden an Ubuntu Host over SS
 Run this demo from the same folder and the same shell as the previous one.
 
 ```bash
-cd demos/12-agentic-devops/02-ssh-deployment/box-stack
+cd ../02-ssh-deployment/box-stack
 claude
 ```
 

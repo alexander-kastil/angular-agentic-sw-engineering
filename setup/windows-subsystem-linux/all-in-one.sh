@@ -4,8 +4,8 @@ sudo apt update
 sudo apt-get install curl
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/master/install.sh | bash
 sudo apt-get install build-essential
-nvm install 16.15.0
-nvm use 16.15.0
+nvm install 22
+nvm use 22
 npm install -g @angular/cli
 
 # .net

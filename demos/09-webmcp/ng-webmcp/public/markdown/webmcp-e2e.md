@@ -126,7 +126,7 @@ This is a genuine end-to-end test of the agent path: real bundle, real router, r
 
 ```bash
 npx playwright install chromium
-npm run e2e:webmcp
+npx playwright test e2e/webmcp.spec.ts
 ```
 
 `playwright.config.ts` starts the dev server itself, and this spec needs no json-server: the reading list is local component state. It passes against the real bundle:

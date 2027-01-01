@@ -13,7 +13,7 @@ workbench. Run `claude` from the repository root and `npm` commands in the app f
 finished result is in [`l02-secrets-vault-solution/`](./l02-secrets-vault-solution/).
 
 ```bash
-cd labs/lab-02/l02-secrets-vault-starter
+cd l02-secrets-vault-starter
 npm install
 npm start
 ```

@@ -53,4 +53,4 @@ Hover the div and watch `wasHovered` count up in the DOM.
 
 The right-hand side is an expression evaluated against the class instance, so signals are called: `'checked()'`, not `'checked'`.
 
-![hostbinding](/assets/images/hostbinding.png)
+![hostbinding](../images/hostbinding.png)
